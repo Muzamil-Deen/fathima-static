@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail | Fathima Jewelry</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #050505;
+            --color-primary: #FFD700;
+            --color-text-main: #FFFFFF;
+            --font-main: 'Inter', sans-serif;
+            --font-heading: 'Playfair Display', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text-main);
+            font-family: var(--font-main);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, var(--color-primary), #C5A000);
+            color: #000;
+            font-weight: 600;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-outline {
+            border: 1px solid var(--color-primary);
+            color: var(--color-primary);
+            padding: 8px 20px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 215, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="container">
+        <nav class="navbar">
+            <div class="logo">Fathima Jewelry</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" style="color: var(--color-primary);">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container" style="padding-top: 50px; padding-bottom: 50px;">
+        <a href="products.html" class="btn-outline">&larr; Back to Collection</a>
+
+        <div id="product-content" style="display: flex; flex-wrap: wrap; gap: 50px; align-items: center;">
+            <div
+                style="flex: 1 1 400px; height: 500px; background: #111; overflow: hidden; border-radius: 8px; border: 1px solid #333;">
+                <img id="p-img" src="" alt="Product Image" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+
+            <div style="flex: 1 1 400px;">
+                <h1 id="p-name" style="font-size: 3rem; margin-bottom: 10px;">Loading...</h1>
+                <p id="p-price" style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 30px;">...</p>
+
+                <div
+                    style="background: rgba(255,255,255,0.05); padding: 20px; border-radius: 8px; margin-bottom: 30px;">
+                    <h4 style="margin-bottom: 10px;">Description</h4>
+                    <p id="p-desc" style="color: #ccc; line-height: 1.6;">...</p>
+                </div>
+
+                <button class="btn" onclick="alert('Inquiry Sent!')">Inquire Now</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Use Javascript to make this page "Dynamic"
+        const products = [
+            { id: 1, name: "Imperial Gold Ring", price: "₹ 45,000", image: "images/ring.jpg", desc: "Handcrafted 22K gold ring with traditional motifs." },
+            { id: 2, name: "Temple Necklace", price: "₹ 1,20,000", image: "images/necklace.jpg", desc: "Exquisite temple jewelry necklace with ruby accents." },
+            { id: 3, name: "Royal Jhumkas", price: "₹ 85,000", image: "images/earrings.jpg", desc: "Heavy gold jhumkas perfect for bridal wear." },
+            { id: 4, name: "Classic Gold Chain", price: "₹ 60,000", image: "images/chain.jpg", desc: "Sturdy and elegant 24K gold chain." },
+            { id: 5, name: "Bridal Anklets", price: "₹ 55,000", image: "images/anklet.jpg", desc: "Traditional silver anklets plated with gold." },
+            { id: 6, name: "Rani Haar", price: "₹ 2,50,000", image: "images/long_necklace.jpg", desc: "Long multi-strand necklace for a royal look." }
+        ];
+
+        // Read URL Param
+        const urlParams = new URLSearchParams(window.location.search);
+        const id = parseInt(urlParams.get('id'));
+
+        const product = products.find(p => p.id === id);
+
+        if (product) {
+            document.title = product.name + " | Fathima Jewelry";
+            document.getElementById('p-name').innerText = product.name;
+            document.getElementById('p-price').innerText = product.price;
+            document.getElementById('p-desc').innerText = product.desc;
+            document.getElementById('p-img').src = product.image;
+        } else {
+            document.getElementById('product-content').innerHTML = "<h2>Product Not Found</h2>";
+        }
+    </script>
+</body>
+
+</html>

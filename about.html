@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Fathima Jewelry</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #050505;
+            --color-primary: #FFD700;
+            --color-text-main: #FFFFFF;
+            --font-main: 'Inter', sans-serif;
+            --font-heading: 'Playfair Display', serif;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text-main);
+            font-family: var(--font-main);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-primary);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="container" style="max-width: 1200px;">
+        <nav class="navbar">
+            <div class="logo">Fathima Jewelry</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html" style="color: var(--color-primary);">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main class="container" style="padding-top: 50px;">
+        <h1 style="text-align: center;">About Fathima Jewelry</h1>
+        <p style="margin-top: 20px; line-height: 1.6;">
+            Welcome to Fathima Jewelry, where tradition meets elegance. For over two decades, we have been crafting the
+            finest 24-carat gold and diamond jewelry for our discerning customers.
+        </p>
+    </main>
+</body>
+
+</html>

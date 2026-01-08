@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Fathima Jewelry</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #050505;
+            --color-surface: #121212;
+            --color-primary: #FFD700;
+            --color-text-main: #FFFFFF;
+            --font-main: 'Inter', sans-serif;
+            --font-heading: 'Playfair Display', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text-main);
+            font-family: var(--font-main);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+            background: rgba(5, 5, 5, 0.9);
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+        }
+
+        .img-container {
+            height: 250px;
+            background: #000;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .card:hover img {
+            transform: scale(1.05);
+        }
+
+        .price {
+            color: var(--color-primary);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="container">
+        <nav class="navbar">
+            <div class="logo">Fathima Jewelry</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" style="color: var(--color-primary);">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 style="text-align: center; margin-top: 40px;">Our Collection</h2>
+        <div class="grid">
+            <!-- Product 1 -->
+            <a href="product-detail.html?id=1" class="card">
+                <div class="img-container">
+                    <img src="images/ring.jpg" alt="Imperial Gold Ring">
+                </div>
+                <h3>Imperial Gold Ring</h3>
+                <div style="display:flex; justify-content:space-between;">
+                    <span style="color:#aaa;">Ring</span>
+                    <span class="price">₹ 45,000</span>
+                </div>
+            </a>
+            <!-- Product 2 -->
+            <a href="product-detail.html?id=2" class="card">
+                <div class="img-container">
+                    <img src="images/necklace.jpg" alt="Temple Necklace">
+                </div>
+                <h3>Temple Necklace</h3>
+                <div style="display:flex; justify-content:space-between;">
+                    <span style="color:#aaa;">Necklace</span>
+                    <span class="price">₹ 1,20,000</span>
+                </div>
+            </a>
+            <!-- Product 3 -->
+            <a href="product-detail.html?id=3" class="card">
+                <div class="img-container">
+                    <img src="images/earrings.jpg" alt="Royal Jhumkas">
+                </div>
+                <h3>Royal Jhumkas</h3>
+                <div style="display:flex; justify-content:space-between;">
+                    <span style="color:#aaa;">Earring</span>
+                    <span class="price">₹ 85,000</span>
+                </div>
+            </a>
+            <!-- Product 4 -->
+            <a href="product-detail.html?id=4" class="card">
+                <div class="img-container">
+                    <img src="images/chain.jpg" alt="Classic Gold Chain">
+                </div>
+                <h3>Classic Gold Chain</h3>
+                <div style="display:flex; justify-content:space-between;">
+                    <span style="color:#aaa;">Chain</span>
+                    <span class="price">₹ 60,000</span>
+                </div>
+            </a>
+            <!-- Product 5 -->
+            <a href="product-detail.html?id=5" class="card">
+                <div class="img-container">
+                    <img src="images/anklet.jpg" alt="Bridal Anklet">
+                </div>
+                <h3>Bridal Anklet</h3>
+                <div style="display:flex; justify-content:space-between;">
+                    <span style="color:#aaa;">Anklet</span>
+                    <span class="price">₹ 55,000</span>
+                </div>
+            </a>
+            <!-- Product 6 -->
+            <a href="product-detail.html?id=6" class="card">
+                <div class="img-container">
+                    <img src="images/long_necklace.jpg" alt="Rani Haar">
+                </div>
+                <h3>Rani Haar</h3>
+                <div style="display:flex; justify-content:space-between;">
+                    <span style="color:#aaa;">Long Necklace</span>
+                    <span class="price">₹ 2,50,000</span>
+                </div>
+            </a>
+        </div>
+    </main>
+</body>
+
+</html>
